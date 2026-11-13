@@ -2,57 +2,57 @@
   "nav": {
     "home": "Home",
     "about": "About",
-    "services": "Services",
+    "services": "Expertise",
     "portfolio": "Portfolio",
     "contact": "Contact"
   },
   "home": {
     "hero": {
-      "titleStart": "Systems",
-      "titleHighlight": "Studio",
-      "description": "I turn your boldest ideas into a system of any genre and complexity. From concept to launch.",
-      "cta": "I WANT A SYSTEM!"
+      "titleStart": "Ellen",
+      "titleHighlight": "Morganna",
+      "description": "I'm a full stack developer and software engineer. For over 8 years, I've turned business needs into web applications, from institutional websites to corporate and healthcare platforms.",
+      "cta": "Let's talk"
     },
     "images": {
-      "avatarAlt": "Ellen Morganna avatar",
-      "avatarLaptopAlt": "Ellen Morganna avatar with laptop",
-      "monitorAlt": "Monitor with React code"
+      "avatarAlt": "Avatar of Ellen Morganna, full stack developer",
+      "avatarLaptopAlt": "Illustration of Ellen Morganna with a laptop",
+      "monitorAlt": "Monitor displaying React code"
     },
     "about": {
-      "title": "About Me",
-      "description": "Your passport to epic adventures. I am a creator dedicated to bringing your idea into the digital world.",
+      "title": "About me",
+      "description": "My career brings together web development, quality, and collaboration. I spent over 3 years at CI&T on Johnson & Johnson projects, using English daily with international teams. At Vitta, I reduced production errors on a telemedicine platform by 99% through Datadog monitoring and fixes to critical issues. I have a degree in Information Systems from the University of Uberaba, and I like to understand each problem before writing the first line of code.",
       "stats": {
-        "projects": "Projects",
-        "awards": "Awards",
-        "years": "Years"
+        "projects": "Years of experience",
+        "awards": "Years in global teams",
+        "years": "Fewer errors at Vitta"
       }
     },
     "services": {
-      "titleStart": "What we do for",
-      "titleHighlight": "You",
+      "titleStart": "How I can",
+      "titleHighlight": "contribute",
       "cards": {
         "development": {
-          "title": "Development",
-          "description": "Full creation for iOS, Android, Windows and macOS."
+          "title": "Web applications",
+          "description": "Interfaces built with React, Next.js, and Vue.js, focusing on usability and product development. At Autoscar, I worked with React and Node.js."
         },
         "release": {
-          "title": "Publishing",
-          "description": "Strategic release and market growth worldwide."
+          "title": "APIs and systems",
+          "description": "Development with Node.js and PHP, REST API integrations, and relational databases. Experience with Kafka and Redis in distributed services."
         },
         "marketing": {
-          "title": "Marketing",
-          "description": "User acquisition and engagement strategies."
+          "title": "Drupal and CMS",
+          "description": "Websites and portals built with Drupal and WordPress. Projects include Mentor and Conquista City Council, both developed with Drupal."
         },
         "localization": {
-          "title": "Localization",
-          "description": "Adaptation to different global languages and cultures."
+          "title": "Quality and cloud",
+          "description": "Testing with Jest, monitoring with Datadog, and delivery with Docker, Kubernetes, and AWS. Clean code and code reviews are part of how I work."
         }
       }
     },
     "cta": {
-      "title": "Wait!",
-      "description": "Leave a request and receive a free consultation with your game concept.",
-      "emailPlaceholder": "Your professional email",
+      "title": "Let's talk",
+      "description": "Have a project or an opportunity? Email me at ers.morganna@gmail.com. Let's discuss what you need and how I can contribute.",
+      "emailPlaceholder": "Your contact email",
       "send": "Send"
     }
   }

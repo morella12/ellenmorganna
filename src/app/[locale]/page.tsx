@@ -81,15 +81,15 @@ export default async function LandingPage({params}: Props) {
             <p className="text-gray-400 leading-relaxed">{t('about.description')}</p>
             <div className="flex gap-12 mt-12">
               <div>
-                <span className="text-4xl font-black block">+50</span>{' '}
+                <span className="text-4xl font-black block">8+</span>{' '}
                 <span className="text-xs text-gray-500 uppercase">{t('about.stats.projects')}</span>
               </div>
               <div>
-                <span className="text-4xl font-black block">3</span>{' '}
+                <span className="text-4xl font-black block">3+</span>{' '}
                 <span className="text-xs text-gray-500 uppercase">{t('about.stats.awards')}</span>
               </div>
               <div>
-                <span className="text-4xl font-black block">6</span>{' '}
+                <span className="text-4xl font-black block">99%</span>{' '}
                 <span className="text-xs text-gray-500 uppercase">{t('about.stats.years')}</span>
               </div>
             </div>

@@ -1,58 +1,58 @@
 {
   "nav": {
-    "home": "Home",
+    "home": "Início",
     "about": "Sobre",
-    "services": "Servicos",
-    "portfolio": "Portfolio",
+    "services": "Atuação",
+    "portfolio": "Portfólio",
     "contact": "Contato"
   },
   "home": {
     "hero": {
-      "titleStart": "Estudio de",
-      "titleHighlight": "Sistemas",
-      "description": "Realizo suas ideias mais ousadas em um sistema de qualquer genero e complexidade. Do conceito ao lancamento.",
-      "cta": "QUERO UM SISTEMA!"
+      "titleStart": "Ellen",
+      "titleHighlight": "Morganna",
+      "description": "Sou desenvolvedora full stack e engenheira de software. Há mais de 8 anos, transformo necessidades de negócio em aplicações web, de sites institucionais a plataformas corporativas e de saúde.",
+      "cta": "Vamos conversar"
     },
     "images": {
-      "avatarAlt": "Avatar Ellen Morganna",
-      "avatarLaptopAlt": "Avatar Ellen Morganna no laptop",
-      "monitorAlt": "Monitor com codigos React"
+      "avatarAlt": "Avatar de Ellen Morganna, desenvolvedora full stack",
+      "avatarLaptopAlt": "Ilustração de Ellen Morganna com um notebook",
+      "monitorAlt": "Monitor com código React"
     },
     "about": {
-      "title": "Sobre Mim",
-      "description": "Seu passaporte para aventuras epicas. Sou criadora dedicada a colocar a sua ideia no mundo digital.",
+      "title": "Sobre mim",
+      "description": "Minha trajetória conecta desenvolvimento web, qualidade e colaboração. Atuei por mais de 3 anos na CI&T em projetos da Johnson & Johnson, trabalhando diariamente em inglês com times internacionais. Na Vitta, reduzi em 99% os erros em produção de uma plataforma de telemedicina com monitoramento no Datadog e correção de falhas críticas. Tenho formação em Sistemas de Informação pela Universidade de Uberaba e gosto de entender cada problema antes de escrever a primeira linha de código.",
       "stats": {
-        "projects": "Projetos",
-        "awards": "Premios",
-        "years": "Anos"
+        "projects": "Anos de experiência",
+        "awards": "Anos em times globais",
+        "years": "Menos erros na Vitta"
       }
     },
     "services": {
-      "titleStart": "Fazemos para",
-      "titleHighlight": "Voce",
+      "titleStart": "Como posso",
+      "titleHighlight": "contribuir",
       "cards": {
         "development": {
-          "title": "Desenvolvimento",
-          "description": "Criacao completa para iOS, Android, Windows e macOS."
+          "title": "Aplicações web",
+          "description": "Interfaces com React, Next.js e Vue.js, com foco em usabilidade e evolução do produto. Na Autoscar, trabalhei com React e Node.js."
         },
         "release": {
-          "title": "Publicacao",
-          "description": "Lancamento estrategico e popularizacao no mercado global."
+          "title": "APIs e sistemas",
+          "description": "Desenvolvimento com Node.js e PHP, integração de APIs REST e bancos relacionais. Experiência com Kafka e Redis em serviços distribuídos."
         },
         "marketing": {
-          "title": "Marketing",
-          "description": "Estrategias de aquisicao de usuarios e engajamento."
+          "title": "Drupal e CMS",
+          "description": "Desenvolvimento de sites e portais com Drupal e WordPress. Entre os projetos estão a Mentor e a Câmara Municipal de Conquista, ambos em Drupal."
         },
         "localization": {
-          "title": "Localizacao",
-          "description": "Adaptacao para diferentes idiomas e culturas globais."
+          "title": "Qualidade e cloud",
+          "description": "Testes com Jest, monitoramento com Datadog e entregas com Docker, Kubernetes e AWS. Código limpo e revisão fazem parte do meu trabalho."
         }
       }
     },
     "cta": {
-      "title": "Espere!",
-      "description": "Deixe uma solicitacao e receba uma consultoria gratuita com o conceito do seu jogo.",
-      "emailPlaceholder": "Seu e-mail profissional",
+      "title": "Vamos conversar?",
+      "description": "Tem um projeto ou uma oportunidade? Escreva para ers.morganna@gmail.com. Vamos conversar sobre o que você precisa e como posso contribuir.",
+      "emailPlaceholder": "Seu e-mail para contato",
       "send": "Enviar"
     }
   }
